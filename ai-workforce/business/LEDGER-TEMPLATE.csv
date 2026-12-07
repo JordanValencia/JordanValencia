@@ -1,0 +1,2 @@
+date,task,type,amount_nok,account,counterparty_ref,payment_method,reported,notes
+2026-01-01,T-0000,revenue,0,business,customer-001,unknown,no,"example row - delete; real ledger lives in the private overlay"

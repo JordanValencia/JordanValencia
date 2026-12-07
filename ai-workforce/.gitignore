@@ -1,0 +1,4 @@
+# Personal and financial details never go into a public repository.
+private/
+__pycache__/
+*.pyc
